@@ -7,6 +7,14 @@ und dieses Projekt verwendet [Semantic Versioning](https://semver.org/lang/de/).
 
 ---
 
+## [2.15.1] - 2026-12-14
+
+### Behoben
+
+- **Objektliste liess sich seitlich scrollen, am Handy fehlte dadurch das Menue** - Die unsichtbaren Auswahlfelder hinter den Zimmer-Pillen im Filter ("Alle", "1+" bis "5+") waren absolut positioniert, die Pille selbst aber nicht. Sie hingen deshalb am aeusseren Filter-Container, uebernahmen dessen volle Breite und ragten aus dem eingeklappten Filterbereich heraus. Folge: die Seite war deutlich breiter als der Bildschirm (gemessen 592 statt 375 px am Handy, 2312 statt 1440 px am Desktop), mit waagrechtem Scrollbalken, und bei Themes mit Menue-Button rechts oben lag dieser ausserhalb des Bildes. Die Pille ist jetzt der Bezugsrahmen fuer ihr Auswahlfeld, das Feld selbst ist auf 1 px begrenzt. Aussehen, Klick, Tastaturbedienung und Filterergebnis sind unveraendert (geprueft auf zwei Kundenseiten bei 375, 820 und 1440 px).
+
+---
+
 ## [2.15.0] - 2026-10-07
 
 ### Hinzugefuegt

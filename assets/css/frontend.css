@@ -4004,8 +4004,20 @@ body:has(dialog[open]) .dbw-whatsapp-floating {
 	gap: 6px;
 }
 
+/* The pill is the containing block of its hidden radio. Without this the
+   radio hangs off the filter container, takes its full width and escapes
+   the collapsed filter area, which made the whole page scroll sideways. */
+#dbw-immo-suite .dbw-room-pill {
+	position: relative;
+}
+
 #dbw-immo-suite .dbw-room-pill input {
 	position: absolute;
+	top: 0;
+	left: 0;
+	width: 1px;
+	height: 1px;
+	margin: 0;
 	opacity: 0;
 	pointer-events: none;
 }
